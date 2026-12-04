@@ -1,17 +1,4 @@
 {
-  "collected_at": "2026-12-03T21:56:05.638656+00:00",
-  "paths": [
-    {
-      "path": "/audiotesting/Headphones-PL",
-      "title": "Overview",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/audiotesting/Headphones-PL/commit/9175a1768cd066ae0f0304f6dd22100544ce97b9",
-      "title": "/commit/9175a1768cd066ae0f0304f6dd22100544ce97b9",
-      "count": 1,
-      "uniques": 1
-    }
-  ]
+  "collected_at": "2026-12-04T11:23:44.958865+00:00",
+  "paths": []
 }
