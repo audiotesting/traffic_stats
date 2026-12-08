@@ -1,25 +1,25 @@
 [
   {
     "repository": "headphones",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
-    "clones_14d_total": 2,
-    "unique_cloners_14d": 2,
+    "clones_14d_total": 3,
+    "unique_cloners_14d": 3,
     "top_referrer": "N/A"
   },
   {
     "repository": "Headphones-ES",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
-    "clones_14d_total": 2,
-    "unique_cloners_14d": 2,
+    "clones_14d_total": 3,
+    "unique_cloners_14d": 3,
     "top_referrer": "N/A"
   },
   {
     "repository": "Headphones-IT",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 2,
@@ -28,7 +28,16 @@
   },
   {
     "repository": "Headphones-PL",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
+    "views_14d_total": 0,
+    "unique_visitors_14d": 0,
+    "clones_14d_total": 3,
+    "unique_cloners_14d": 3,
+    "top_referrer": "N/A"
+  },
+  {
+    "repository": "Headphones-SK",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 2,
@@ -36,17 +45,8 @@
     "top_referrer": "N/A"
   },
   {
-    "repository": "Headphones-SK",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
-    "views_14d_total": 0,
-    "unique_visitors_14d": 0,
-    "clones_14d_total": 1,
-    "unique_cloners_14d": 1,
-    "top_referrer": "N/A"
-  },
-  {
     "repository": "Headphones-UA",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 3,
@@ -55,16 +55,16 @@
   },
   {
     "repository": "keyboards3",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
-    "clones_14d_total": 2,
-    "unique_cloners_14d": 2,
+    "clones_14d_total": 3,
+    "unique_cloners_14d": 3,
     "top_referrer": "N/A"
   },
   {
     "repository": "keyboardsESP",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 5,
@@ -73,16 +73,16 @@
   },
   {
     "repository": "keyboardsITA",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
-    "clones_14d_total": 1,
-    "unique_cloners_14d": 1,
+    "clones_14d_total": 2,
+    "unique_cloners_14d": 2,
     "top_referrer": "N/A"
   },
   {
     "repository": "keyboardsPOL",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 4,
@@ -91,16 +91,16 @@
   },
   {
     "repository": "keyboardsSVK",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
-    "clones_14d_total": 2,
-    "unique_cloners_14d": 2,
+    "clones_14d_total": 3,
+    "unique_cloners_14d": 3,
     "top_referrer": "N/A"
   },
   {
     "repository": "keyboardsUA",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 2,
@@ -109,43 +109,25 @@
   },
   {
     "repository": "mice",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
-    "clones_14d_total": 2,
-    "unique_cloners_14d": 2,
+    "clones_14d_total": 3,
+    "unique_cloners_14d": 3,
     "top_referrer": "N/A"
   },
   {
     "repository": "miceESP",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
-    "clones_14d_total": 2,
-    "unique_cloners_14d": 2,
+    "clones_14d_total": 3,
+    "unique_cloners_14d": 3,
     "top_referrer": "N/A"
   },
   {
     "repository": "miceITA",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
-    "views_14d_total": 0,
-    "unique_visitors_14d": 0,
-    "clones_14d_total": 1,
-    "unique_cloners_14d": 1,
-    "top_referrer": "N/A"
-  },
-  {
-    "repository": "micePOL",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
-    "views_14d_total": 0,
-    "unique_visitors_14d": 0,
-    "clones_14d_total": 6,
-    "unique_cloners_14d": 5,
-    "top_referrer": "N/A"
-  },
-  {
-    "repository": "miceSVK",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 2,
@@ -153,8 +135,26 @@
     "top_referrer": "N/A"
   },
   {
+    "repository": "micePOL",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
+    "views_14d_total": 0,
+    "unique_visitors_14d": 0,
+    "clones_14d_total": 7,
+    "unique_cloners_14d": 6,
+    "top_referrer": "N/A"
+  },
+  {
+    "repository": "miceSVK",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
+    "views_14d_total": 0,
+    "unique_visitors_14d": 0,
+    "clones_14d_total": 3,
+    "unique_cloners_14d": 3,
+    "top_referrer": "N/A"
+  },
+  {
     "repository": "miceUA",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 2,
@@ -163,7 +163,7 @@
   },
   {
     "repository": "TestApplications",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
     "clones_14d_total": 2,
@@ -172,11 +172,11 @@
   },
   {
     "repository": "traffic_stats",
-    "collected_at": "2026-12-07T03:57:06.454816+00:00",
+    "collected_at": "2026-12-08T07:59:04.399293+00:00",
     "views_14d_total": 0,
     "unique_visitors_14d": 0,
-    "clones_14d_total": 234,
-    "unique_cloners_14d": 89,
+    "clones_14d_total": 215,
+    "unique_cloners_14d": 81,
     "top_referrer": "N/A"
   }
 ]
