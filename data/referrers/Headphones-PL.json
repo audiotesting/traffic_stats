@@ -1,4 +1,10 @@
 {
-  "collected_at": "2026-12-15T16:21:18.441877+00:00",
-  "referrers": []
+  "collected_at": "2026-12-16T10:02:00.258253+00:00",
+  "referrers": [
+    {
+      "referrer": "Bing",
+      "count": 3,
+      "uniques": 2
+    }
+  ]
 }

@@ -1,4 +1,41 @@
 {
-  "collected_at": "2026-12-15T16:21:18.288959+00:00",
-  "paths": []
+  "collected_at": "2026-12-16T10:02:00.092603+00:00",
+  "paths": [
+    {
+      "path": "/audiotesting/Headphones-PL",
+      "title": "Overview",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/audiotesting/Headphones-PL/issues",
+      "title": "/issues",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/audiotesting/Headphones-PL/projects",
+      "title": "/projects",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/audiotesting/Headphones-PL/pulse",
+      "title": "/pulse",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/audiotesting/Headphones-PL/releases",
+      "title": "/releases",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/audiotesting/Headphones-PL/security",
+      "title": "/security",
+      "count": 1,
+      "uniques": 1
+    }
+  ]
 }
