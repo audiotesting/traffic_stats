@@ -1,7 +1,7 @@
 {
   "repo": "Headphones-PL",
-  "total_views": 21,
-  "total_uniques": 5,
+  "total_views": 29,
+  "total_uniques": 7,
   "daily": {
     "2026-08-04": {
       "views": 0,
@@ -530,6 +530,14 @@
     "2026-12-13": {
       "views": 0,
       "uniques": 0
+    },
+    "2026-12-14": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "views": 8,
+      "uniques": 2
     }
   }
 }
